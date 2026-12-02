@@ -265,26 +265,37 @@ footer {
 }
 
 
+
 @media (max-width: 600px) {
+
+  * {
+    box-sizing: border-box;
+  }
 
   header {
     justify-content: center;
     text-align: center;
-    padding: 15px;
+    padding: 15px 12px;
+    gap: 12px;
   }
 
   nav {
+    width: 100%;
     justify-content: center;
-    gap: 13px;
+    gap: 12px;
     flex-wrap: wrap;
   }
 
+  nav a {
+    font-size: 14px;
+  }
+
   .hero {
-    padding: 65px 18px;
+    padding: 55px 16px;
   }
 
   .hero h1 {
-    font-size: 29px;
+    font-size: 27px;
     line-height: 1.4;
   }
 
@@ -294,13 +305,13 @@ footer {
   }
 
   .section-title {
-    font-size: 25px;
+    font-size: 24px;
   }
 
   .intro {
     font-size: 15px;
-    line-height: 1.6;
-    padding: 0 12px;
+    line-height: 1.7;
+    padding: 0 10px;
   }
 
   .cards {
@@ -323,6 +334,7 @@ footer {
     box-sizing: border-box;
   }
 }
+
 
 
 /* Design du formulaire SmartSkill Hub */
