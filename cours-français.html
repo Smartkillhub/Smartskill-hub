@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cours complet de français | SMARTSKILL HUB</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f6fb;color:#263247;line-height:1.7}
+header{background:#10264b;color:white;text-align:center;padding:25px 15px}
+header h1{margin:0;font-size:27px}
+header p{margin:5px 0}
+.container{max-width:900px;margin:auto;padding:15px}
+.intro,.lesson{background:white;border-radius:12px;padding:18px;margin:16px 0;box-shadow:0 2px 8px #0000000c}
+h2{color:#123b70}
+h3{color:#1765a5;margin-top:20px}
+.lesson{border-left:5px solid #1765a5}
+.lesson summary{font-size:19px;font-weight:bold;color:#123b70;cursor:pointer}
+.lesson summary::marker{color:#1765a5}
+.example{background:#eef5ff;padding:12px;border-radius:8px;margin:10px 0}
+.exercise{background:#f0f8f3;padding:13px;border-radius:8px;margin-top:15px}
+button{background:#1765a5;color:white;border:0;padding:11px 16px;border-radius:7px;cursor:pointer;margin-top:8px}
+button:hover{background:#10264b}
+input[type=radio]{margin-right:7px}
+.question{margin:14px 0}
+.result{font-weight:bold;margin-top:10px}
+footer{text-align:center;background:#10264b;color:white;padding:18px;margin-top:30px}
+a{color:#1765a5}
+</style>
+</head>
+<body>
+
+<header>
+<h1>SMARTSKILL HUB</h1>
+<p>Formation complète en langue française</p>
+<p>Apprendre – Comprendre – Communiquer</p>
+</header>
+
+<div class="container">
+
+<div class="intro">
+<h2>Bienvenue dans votre cours de français !</h2>
+<p>Ce programme vous accompagne progressivement dans l'apprentissage du français. Vous allez découvrir la grammaire, l'orthographe, le vocabulaire, la conjugaison et la communication.</p>
+<p><strong>Conseil :</strong> étudiez chaque leçon, lisez les exemples et faites les exercices avant de passer à la suivante.</p>
+</div>
+
+<!-- LEÇON 1 -->
+<details class="lesson">
+<summary>Leçon 1 : Introduction à la langue française</summary>
+<h3>1. Qu'est-ce que le français ?</h3>
+<p>Le français est une langue utilisée pour communiquer, apprendre, travailler et échanger avec les autres.</p>
+<h3>2. Pourquoi apprendre le français ?</h3>
+<ul>
+<li>Pour mieux communiquer.</li>
+<li>Pour réussir ses études.</li>
+<li>Pour trouver des opportunités professionnelles.</li>
+<li>Pour découvrir d'autres cultures.</li>
+</ul>
+<h3>3. Quelques expressions de base</h3>
+<div class="example">
+Bonjour !<br>
+Merci beaucoup.<br>
+S'il vous plaît.<br>
+Excusez-moi.<br>
+Au revoir !
+</div>
+<h3>4. Exercice</h3>
+<p>Quelle expression permet de remercier quelqu'un ?</p>
+<label><input type="radio" name="q1" value="a"> Bonjour</label><br>
+<label><input type="radio" name="q1" value="b"> Merci</label><br>
+<label><input type="radio" name="q1" value="c"> Au revoir</label><br>
+<button onclick="check('q1','b','r1')">Vérifier</button>
+<p class="result" id="r1"></p>
+</details>
+
+<!-- LEÇON 2 -->
+<details class="lesson">
+<summary>Leçon 2 : L'alphabet et la prononciation</summary>
+<h3>1. L'alphabet français</h3>
+<p>L'alphabet français comprend 26 lettres.</p>
+<div class="example">
+A – B – C – D – E – F – G – H – I – J – K – L – M<br>
+N – O – P – Q – R – S – T – U – V – W – X – Y – Z
+</div>
+<h3>2. Les voyelles</h3>
+<p>Les principales voyelles sont : A, E, I, O, U et Y.</p>
+<h3>3. Les accents</h3>
+<ul>
+<li>é : accent aigu, comme dans école.</li>
+<li>è : accent grave, comme dans père.</li>
+<li>ê : accent circonflexe, comme dans fête.</li>
+<li>ë : tréma, comme dans Noël.</li>
+</ul>
+<h3>4. Les sons</h3>
+<ul>
+<li>OU : bouche.</li>
+<li>CH : chat.</li>
+<li>AN : enfant.</li>
+<li>ON : maison.</li>
+<li>OI : voiture.</li>
+</ul>
+<h3>5. Exercice</h3>
+<p>Combien de lettres compte l'alphabet français ?</p>
+<label><input type="radio" name="q2" value="a"> 24</label><br>
+<label><input type="radio" name="q2" value="b"> 26</label><br>
+<label><input type="radio" name="q2" value="c"> 28</label><br>
+<button onclick="check('q2','b','r2')">Vérifier</button>
+<p class="result" id="r2"></p>
+</details>
+
+<!-- LEÇON 3 -->
+<details class="lesson">
+<summary>Leçon 3 : Les salutations et la politesse</summary>
+<h3>1. Saluer une personne</h3>
+<ul>
+<li>Bonjour : pendant la journée.</li>
+<li>Bonsoir : le soir.</li>
+<li>Salut : avec les amis.</li>
+<li>Bonne nuit : avant de dormir.</li>
+</ul>
+<h3>2. Les formules de politesse</h3>
+<ul>
+<li>S'il vous plaît.</li>
+<li>Merci beaucoup.</li>
+<li>Je vous en prie.</li>
+<li>Excusez-moi.</li>
+<li>Je vous remercie.</li>
+</ul>
+<h3>3. Demander des nouvelles</h3>
+<div class="example">
+A : Bonjour, comment allez-vous ?<br>
+B : Je vais bien, merci. Et vous ?<br>
+A : Très bien, merci !
+</div>
+<h3>4. Exercice</h3>
+<p>Quelle formule utilise-t-on généralement le soir pour saluer quelqu'un ?</p>
+<label><input type="radio" name="q3" value="a"> Bonsoir</label><br>
+<label><input type="radio" name="q3" value="b"> Bonne nuit</label><br>
+<label><input type="radio" name="q3" value="c"> À demain</label><br>
+<button onclick="check('q3','a','r3')">Vérifier</button>
+<p class="result" id="r3"></p>
+</details>
+
+<!-- LEÇON 4 -->
+<details class="lesson">
+<summary>Leçon 4 : Les noms, les articles et les pronoms</summary>
+<h3>1. Le nom</h3>
+<p>Un nom désigne une personne, un animal, un lieu ou une chose.</p>
+<div class="example">
+Personne : étudiant.<br>
+Animal : chien.<br>
+Lieu : école.<br>
+Objet : livre.
+</div>
+<h3>2. Les articles</h3>
+<ul>
+<li>Le : le garçon.</li>
+<li>La : la fille.</li>
+<li>L' : l'école.</li>
+<li>Les : les enfants.</li>
+<li>Un, une, des : articles indéfinis.</li>
+</ul>
+<h3>3. Les pronoms personnels</h3>
+<p>Je, tu, il, elle, nous, vous, ils, elles.</p>
+<div class="example">
+Marie chante. → Elle chante.<br>
+Paul et Jean jouent. → Ils jouent.
+</div>
+<h3>4. Exercice</h3>
+<p>Quel pronom remplace « Marie » ?</p>
+<label><input type="radio" name="q4" value="a"> Il</label><br>
+<label><input type="radio" name="q4" value="b"> Elle</label><br>
+<label><input type="radio" name="q4" value="c"> Nous</label><br>
+<button onclick="check('q4','b','r4')">Vérifier</button>
+<p class="result" id="r4"></p>
+</details>
+
+<!-- LEÇON 5 -->
+<details class="lesson">
+<summary>Leçon 5 : Les adjectifs et les accords</summary>
+<h3>1. Qu'est-ce qu'un adjectif ?</h3>
+<p>L'adjectif donne une information sur un nom.</p>
+<div class="example">
+Un garçon intelligent.<br>
+Une fille intelligente.<br>
+Une belle maison.<br>
+Un grand bâtiment.
+</div>
+<h3>2. Le féminin</h3>
+<p>On ajoute souvent un « e » pour former le féminin.</p>
+<ul>
+<li>Petit → petite.</li>
+<li>Grand → grande.</li>
+<li>Intelligent → intelligente.</li>
+</ul>
+<p>Attention aux exceptions :</p>
+<ul>
+<li>Beau → belle.</li>
+<li>Heureux → heureuse.</li>
+<li>Actif → active.</li>
+</ul>
+<h3>3. Le pluriel</h3>
+<p>On ajoute souvent un « s » à l'adjectif au pluriel.</p>
+<div class="example">
+Un garçon intelligent.<br>
+Des garçons intelligents.
+</div>
+<h3>4. Exercice</h3>
+<p>Quel est le féminin de « heureux » ?</p>
+<label><input type="radio" name="q5" value="a"> Heureuse</label><br>
+<label><input type="radio" name="q5" value="b"> Heureuxse</label><br>
+<label><input type="radio" name="q5" value="c"> Heureux</label><br>
+<button onclick="check('q5','a','r5')">Vérifier</button>
+<p class="result" id="r5"></p>
+</details>
+
+<!-- LEÇON 6 -->
+<details class="lesson">
+<summary>Leçon 6 : Le vocabulaire de la vie quotidienne</summary>
+<h3>1. À la maison</h3>
+<p>La chambre, la cuisine, le salon, la porte, la fenêtre, le lit, la table.</p>
+<h3>2. À l'école</h3>
+<p>Le professeur, l'élève, le cahier, le stylo, le tableau, la leçon, l'examen.</p>
+<h3>3. Les activités quotidiennes</h3>
+<ul>
+<li>Se réveiller.</li>
+<li>Se laver.</li>
+<li>Prendre le petit-déjeuner.</li>
+<li>Aller au travail ou à l'école.</li>
+<li>Étudier.</li>
+<li>Se reposer.</li>
+</ul>
+<h3>4. Les jours de la semaine</h3>
+<p>Lundi, mardi, mercredi, jeudi, vendredi, samedi et dimanche.</p>
+<h3>5. Exercice</h3>
+<p>Quel objet utilise-t-on pour écrire ?</p>
+<label><input type="radio" name="q6" value="a"> Un stylo</label><br>
+<label><input type="radio" name="q6" value="b"> Un lit</label><br>
+<label><input type="radio" name="q6" value="c"> Une porte</label><br>
+<button onclick="check('q6','a','r6')">Vérifier</button>
+<p class="result" id="r6"></p>
+</details>
+
+<!-- LEÇON 7 -->
+<details class="lesson">
+<summary>Leçon 7 : Construire des phrases simples</summary>
+<h3>1. La phrase</h3>
+<p>Une phrase est un ensemble de mots qui exprime une idée complète.</p>
+<h3>2. La structure d'une phrase</h3>
+<div class="example">
+SUJET + VERBE + COMPLÉMENT<br><br>
+Je mange du riz.<br>
+Marie lit un livre.<br>
+Nous apprenons le français.
+</div>
+<h3>3. Les types de phrases</h3>
+<ul>
+<li>Déclarative : Je suis étudiant.</li>
+<li>Interrogative : Où habites-tu ?</li>
+<li>Exclamative : Quelle belle journée !</li>
+<li>Impérative : Ferme la porte.</li>
+</ul>
+<h3>4. La ponctuation</h3>
+<ul>
+<li>Le point (.) termine une phrase.</li>
+<li>La virgule (,) marque une pause.</li>
+<li>Le point d'interrogation (?) termine une question.</li>
+<li>Le point d'exclamation (!) exprime une émotion.</li>
+</ul>
+<h3>5. Exercice</h3>
+<p>Quelle phrase est correcte ?</p>
+<label><input type="radio" name="q7" value="a"> Je école vais.</label><br>
+<label><input type="radio" name="q7" value="b"> Je vais à l'école.</label><br>
+<label><input type="radio" name="q7" value="c"> École je à vais.</label><br>
+<button onclick="check('q7','b','r7')">Vérifier</button>
+<p class="result" id="r7"></p>
+</details>
+
+<!-- LEÇON 8 -->
+<details class="lesson">
+<summary>Leçon 8 : Poser des questions correctement</summary>
+<h3>1. Les mots interrogatifs</h3>
+<ul>
+<li>Qui : pour demander une personne.</li>
+<li>Quoi : pour demander une chose.</li>
+<li>Où : pour demander un lieu.</li>
+<li>Quand : pour demander un moment.</li>
+<li>Pourquoi : pour demander une raison.</li>
+<li>Comment : pour demander une manière.</li>
+<li>Combien : pour demander une quantité.</li>
+<li>Quel / Quelle : pour demander une précision.</li>
+</ul>
+<h3>2. Les trois constructions d'une question</h3>
+<p><strong>Avec l'intonation :</strong> Tu viens demain ?</p>
+<p><strong>Avec est-ce que :</strong> Est-ce que tu viens demain ?</p>
+<p><strong>Avec l'inversion :</strong> Viens-tu demain ?</p>
+<h3>3. Exemples</h3>
+<div class="example">
+Où habites-tu ?<br>
+Pourquoi apprends-tu le français ?<br>
+Combien coûte ce livre ?<br>
+Comment vas-tu ?
+</div>
+<h3>4. Dialogue</h3>
+<p>A : Où habites-tu ?<br>
+B : J'habite à Lomé.<br>
+A : Que fais-tu dans la vie ?<br>
+B : Je suis étudiant.</p>
+<h3>5. Exercice</h3>
+<p>Quel mot permet de demander un lieu ?</p>
+<label><input type="radio" name="q8" value="a"> Pourquoi</label><br>
+<label><input type="radio" name="q8" value="b"> Où</label><br>
+<label><input type="radio" name="q8" value="c"> Quand</label><br>
+<button onclick="check('q8','b','r8')">Vérifier</button>
+<p class="result" id="r8"></p>
+</details>
+
+<!-- LEÇON 9 -->
+<details class="lesson">
+<summary>Leçon 9 : La conjugaison des verbes</summary>
+<h3>1. Qu'est-ce qu'un verbe ?</h3>
+<p>Le verbe exprime une action ou un état.</p>
+<p>Exemples : manger, courir, parler, être, avoir.</p>
+<h3>2. Les trois groupes</h3>
+<ul>
+<li>Premier groupe : verbes en -ER (parler, manger).</li>
+<li>Deuxième groupe : verbes en -IR avec -issons à nous (finir, choisir).</li>
+<li>Troisième groupe : autres verbes (être, avoir, aller, faire, prendre).</li>
+</ul>
+<h3>3. Le présent du verbe parler</h3>
+<div class="example">
+Je parle.<br>
+Tu parles.<br>
+Il/Elle parle.<br>
+Nous parlons.<br>
+Vous parlez.<br>
+Ils/Elles parlent.
+</div>
+<h3>4. Le verbe finir</h3>
+<div class="example">
+Je finis.<br>
+Tu finis.<br>
+Il finit.<br>
+Nous finissons.<br>
+Vous finissez.<br>
+Ils finissent.
+</div>
+<h3>5. Les verbes irréguliers</h3>
+<p><strong>Être :</strong> je suis, tu es, il est, nous sommes, vous êtes, ils sont.</p>
+<p><strong>Avoir :</strong> j'ai, tu as, il a, nous avons, vous avez, ils ont.</p>
+<p><strong>Aller :</strong> je vais, tu vas, il va, nous allons, vous allez, ils vont.</p>
+<p><strong>Faire :</strong> je fais, tu fais, il fait, nous faisons, vous faites, ils font.</p>
+<h3>6. Les temps principaux</h3>
+<ul>
+<li>Présent : Je travaille.</li>
+<li>Passé composé : J'ai travaillé.</li>
+<li>Futur simple : Je travaillerai.</li>
+</ul>
+<h3>7. Exercice</h3>
+<p>Complète : Nous ___ français.</p>
+<label><input type="radio" name="q9" value="a"> parle</label><br>
+<label><input type="radio" name="q9" value="b"> parlons</label><br>
+<label><input type="radio" name="q9" value="c"> parlez</label><br>
+<button onclick="check('q9','b','r9')">Vérifier</button>
+<p class="result" id="r9"></p>
+</details>
+
+<!-- LEÇON 10 -->
+<details class="lesson">
+<summary>Leçon 10 : L'orthographe et la grammaire</summary>
+<h3>1. Le masculin et le féminin</h3>
+<ul>
+<li>Un garçon / Une fille.</li>
+<li>Un étudiant / Une étudiante.</li>
+<li>Un ami / Une amie.</li>
+<li>Un acteur / Une actrice.</li>
+</ul>
+<h3>2. Le singulier et le pluriel</h3>
+<p>On ajoute généralement « s » au pluriel.</p>
+<ul>
+<li>Un livre → des livres.</li>
+<li>Une maison → des maisons.</li>
+<li>Un bateau → des bateaux.</li>
+<li>Un cheval → des chevaux.</li>
+</ul>
+<h3>3. L'accord des adjectifs</h3>
+<ul>
+<li>Un garçon intelligent.</li>
+<li>Une fille intelligente.</li>
+<li>Des garçons intelligents.</li>
+<li>Des filles intelligentes.</li>
+</ul>
+<h3>4. Les homophones</h3>
+<p><strong>A / À :</strong> Il a un livre. / Il va à l'école.</p>
+<p><strong>Et / Est :</strong> Paul et Marie. / Paul est gentil.</p>
+<p><strong>Son / Sont :</strong> Son cahier. / Ils sont contents.</p>
+<p><strong>Ou / Où :</strong> Thé ou café ? / Où habites-tu ?</p>
+<h3>5. Construire une phrase correcte</h3>
+<p>La structure habituelle est : sujet + verbe + complément.</p>
+<div class="example">
+Correct : Je vais à l'école.<br>
+Incorrect : À école vais je.
+</div>
+<p>La négation utilise généralement « ne… pas ».</p>
+<div class="example">
+Je parle français.<br>
+Je ne parle pas français.
+</div>
+<h3>6. Les connecteurs logiques</h3>
+<ul>
+<li>Addition : et, aussi, de plus.</li>
+<li>Cause : parce que, car, puisque.</li>
+<li>Conséquence : donc, alors, par conséquent.</li>
+<li>Opposition : mais, pourtant, cependant.</li>
+<li>Temps : d'abord, ensuite, puis, enfin.</li>
+</ul>
+<h3>7. Exemple de paragraphe</h3>
+<div class="example">
+D'abord, je me réveille tôt. Ensuite, je prends mon petit-déjeuner. Je vais au travail parce que j'ai des responsabilités. Je suis parfois fatigué, mais je continue mes efforts. Enfin, je rentre à la maison.
+</div>
+<h3>8. Exercice</h3>
+<p>Quelle phrase est correctement écrite ?</p>
+<label><input type="radio" name="q10" value="a"> Les enfants joue.</label><br>
+<label><input type="radio" name="q10" value="b"> Les enfants jouent.</label><br>
+<label><input type="radio" name="q10" value="c"> Les enfant jouent.</label><br>
+<button onclick="check('q10','b','r10')">Vérifier</button>
+<p class="result" id="r10"></p>
+<h3>9. Travail d'écriture</h3>
+<p>Écris cinq phrases sur l'importance de l'apprentissage du français. Utilise au moins deux connecteurs logiques.</p>
+</details>
+
+<!-- LEÇON 11 -->
+<details class="lesson">
+<summary>Leçon 11 : La communication et l'expression orale</summary>
+<h3>Partie 1 : Se présenter</h3>
+<p>Pour se présenter, on peut dire :</p>
+<div class="example">
+Bonjour ! Je m'appelle David.<br>
+J'ai 23 ans.<br>
+J'habite à Lomé.<br>
+Je suis étudiant.<br>
+J'apprends le français pour mieux communiquer.
+</div>
+<p>Questions utiles :</p>
+<ul>
+<li>Comment tu t'appelles ?</li>
+<li>Quel âge as-tu ?</li>
+<li>Où habites-tu ?</li>
+<li>Que fais-tu dans la vie ?</li>
+<li>Quelles langues parles-tu ?</li>
+</ul>
+<h3>Partie 2 : Saluer et prendre congé</h3>
+<p>Pour saluer : Bonjour, Bonsoir, Salut, Comment vas-tu ?</p>
+<p>Pour répondre : Je vais bien, merci. Très bien ! Pas mal !</p>
+<p>Pour partir : Au revoir, À bientôt, À demain, Bonne soirée.</p>
+<h3>Partie 3 : Demander et donner des informations</h3>
+<ul>
+<li>Où habites-tu ? → J'habite à Lomé.</li>
+<li>Quand pars-tu ? → Je pars demain.</li>
+<li>Combien ça coûte ? → Ça coûte 5 000 francs.</li>
+<li>Pourquoi apprends-tu ? → Parce que je veux progresser.</li>
+</ul>
+<p>Formules polies : Excusez-moi, pourriez-vous m'aider ? S'il vous plaît, je voudrais savoir…</p>
+<h3>Partie 4 : Exprimer ses goûts et ses opinions</h3>
+<ul>
+<li>J'aime la musique.</li>
+<li>J'adore le football.</li>
+<li>Je préfère le français.</li>
+<li>Je n'aime pas le mensonge.</li>
+<li>À mon avis, l'éducation est importante.</li>
+<li>Je pense que tu as raison.</li>
+</ul>
+<p>Pour être d'accord : Je suis d'accord. Exactement ! Tu as raison.</p>
+<p>Pour exprimer un désaccord : Je ne suis pas d'accord. Je pense autrement.</p>
+<h3>5. Exercice</h3>
+<p>Quelle expression permet de donner son opinion ?</p>
+<label><input type="radio" name="q11" value="a"> À mon avis</label><br>
+<label><input type="radio" name="q11" value="b"> Au revoir</label><br>
+<label><input type="radio" name="q11" value="c"> À demain</label><br>
+<button onclick="check('q11','a','r11')">Vérifier</button>
+<p class="result" id="r11"></p>
+<h3>6. Travail pratique</h3>
+<p>Écris un petit dialogue de six phrases entre deux personnes qui se rencontrent pour la première fois.</p>
+</details>
+
+<div class="intro">
+<h2>Bravo pour ton parcours !</h2>
+<p>Tu as maintenant un programme de 11 leçons pour développer tes compétences en français.</p>
+<p>Pour progresser, relis les leçons, fais les exercices et pratique régulièrement à l'oral comme à l'écrit.</p>
+<p><strong>SMARTSKILL HUB – Apprendre aujourd'hui, réussir demain !</strong></p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 SMARTSKILL HUB – Tous droits réservés.</p>
+<p>Formation en français</p>
+</footer>
+
+<script>
+function check(question,correct,resultId){
+ const selected=document.querySelector('input[name="'+question+'"]:checked');
+ const result=document.getElementById(resultId);
+ if(!selected){
+  result.textContent="Choisis une réponse avant de vérifier.";
+  result.style.color="#b45309";
+  return;
+ }
+ if(selected.value===correct){
+  result.textContent="Bonne réponse ! Félicitations.";
+  result.style.color="green";
+ }else{
+  result.textContent="Ce n'est pas la bonne réponse. Relis la leçon et réessaie.";
+  result.style.color="red";
+ }
+}
+</script>
+
+</body>
+</html>
