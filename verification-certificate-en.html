@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificate Verification - SMARTSKILL HUB</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f3f8;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px #0002;
+}
+h1 { color: #10264b; }
+input {
+  width: 90%;
+  padding: 13px;
+  margin: 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+}
+button {
+  background: #10264b;
+  color: white;
+  padding: 13px 22px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+#resultat {
+  margin-top: 25px;
+  text-align: left;
+}
+.home {
+  display: inline-block;
+  margin-top: 20px;
+  background: #c49a35;
+  color: #10264b;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🏆 CERTIFICATE VERIFICATION</h1>
+
+<p>Enter your certificate number below to verify its authenticity.</p>
+
+<input type="text" id="numeroCertificat"
+placeholder="Enter certificate number">
+
+<br>
+
+<button onclick="verifierCertificat()">
+Verify Certificate
+</button>
+
+<div id="resultat"></div>
+
+<a href="index.html" class="home">
+← Back to Home
+</a>
+
+</div>
+
+<script>
+const certificats = [
+  {
+    numero: "SSH-PY-1796941696526",
+    nom: "TRAORE Ben Abdou Razak",
+    formation: "Python Programming",
+    note: "20/20",
+    date: "10/12/2026"
+  },
+  {
+    numero: "SSH-HTML-001",
+    nom: "Sample Learner",
+    formation: "HTML and CSS",
+    note: "18/20",
+    date: "10/12/2026"
+  },
+  {
+    numero: "SSH-FR-001",
+    nom: "Sample Learner",
+    formation: "French Language",
+    note: "17/20",
+    date: "10/12/2026"
+  }
+];
+
+function verifierCertificat() {
+  const numero = document
+    .getElementById("numeroCertificat")
+    .value.trim().toUpperCase();
+
+  const resultat = document.getElementById("resultat");
+
+  if (numero === "") {
+    resultat.innerHTML = "Please enter a certificate number.";
+    return;
+  }
+
+  const certificat = certificats.find(
+    c => c.numero.trim().toUpperCase() === numero
+  );
+
+  if (certificat) {
+    resultat.innerHTML = `
+      <h3 style="color:green;">✅ CERTIFICATE RECOGNIZED</h3>
+      <p><strong>Name:</strong> ${certificat.nom}</p>
+      <p><strong>Course:</strong> ${certificat.formation}</p>
+      <p><strong>Score:</strong> ${certificat.note}</p>
+      <p><strong>Date:</strong> ${certificat.date}</p>
+      <p>SMARTSKILL HUB confirms this record exists.</p>
+    `;
+  } else {
+    resultat.innerHTML = `
+      <h3 style="color:red;">❌ CERTIFICATE NOT RECOGNIZED</h3>
+      <p>This number is not in our register.</p>
+    `;
+  }
+}
+</script>
+
+</body>
+</html>
