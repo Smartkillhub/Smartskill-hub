@@ -106,6 +106,64 @@ footer {
     <p>Continue à apprendre et développe tes compétences.</p>
   </section>
 
+  <section class="welcome">
+    <h2>👤 Mon profil d'apprenant</h2>
+
+    <label for="nom">Nom et prénom :</label>
+    <input type="text" id="nom" placeholder="Entre ton nom complet">
+
+    <br><br>
+
+    <label for="email">Adresse e-mail :</label>
+    <input type="email" id="email" placeholder="Entre ton adresse e-mail">
+
+    <br><br>
+
+    <label for="identifiant">Identifiant apprenant :</label>
+    <input type="text" id="identifiant" placeholder="Exemple : SSH-001">
+
+    <br><br>
+
+    <button onclick="enregistrerProfil()">
+      Enregistrer mon profil
+    </button>
+
+    <p id="messageProfil"></p>
+  </section>
+
+  <script>
+  function enregistrerProfil() {
+    const nom = document.getElementById("nom").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const identifiant = document.getElementById("identifiant").value.trim();
+
+    if (!nom || !email || !identifiant) {
+      alert("Veuillez remplir tous les champs.");
+      return;
+    }
+
+    const profil = { nom, email, identifiant };
+
+    localStorage.setItem("profilApprenant", JSON.stringify(profil));
+
+    document.getElementById("messageProfil").textContent =
+      "✅ Profil enregistré avec succès !";
+
+  }
+
+  window.addEventListener("DOMContentLoaded", function() {
+    const profil = JSON.parse(
+      localStorage.getItem("profilApprenant") || "null"
+    );
+
+    if (profil) {
+      document.getElementById("nom").value = profil.nom;
+      document.getElementById("email").value = profil.email;
+      document.getElementById("identifiant").value = profil.identifiant;
+    }
+  });
+  </script>
+
   <div class="cards">
 
     <div class="card">
