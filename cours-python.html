@@ -274,6 +274,7 @@ style="padding:12px; width:90%;">
 </div>
 
 <script>
+
 function corrigerPython() {
   const reponses = {
     q1: "b",
@@ -297,7 +298,20 @@ function corrigerPython() {
 
   document.getElementById("resultatPython").innerHTML =
     "Votre note : " + score + "/20";
+
+  const certificat = document.getElementById("certificatPython");
+
+  if (score >= 14) {
+    certificat.style.display = "block";
+
+    document.getElementById("noteCertificatPython").textContent = score;
+  } else {
+    certificat.style.display = "none";
+
+    alert("Vous devez obtenir au moins 14/20 pour réussir. Continuez vos efforts !");
+  }
 }
+
 </script>
 
 
