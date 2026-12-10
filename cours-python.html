@@ -32,6 +32,30 @@ pre {
   padding: 12px;
   overflow-x: auto;
 }
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  #certificatPython,
+  #certificatPython * {
+    visibility: visible;
+  }
+
+  #certificatPython {
+    display: block !important;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    box-sizing: border-box;
+  }
+
+  #certificatPython button {
+    display: none;
+  }
+}
 </style>
 </head>
 <body>
