@@ -372,5 +372,11 @@ document.getElementById("dateCertificatPython").textContent =
 
 <p><a href="index.html">← Retour à l'accueil</a></p>
 </main>
+<script>
+document.getElementById("nomApprenant").addEventListener("input", function() {
+    document.getElementById("nomSurCertificat").textContent =
+        this.value.trim() || "Nom de l'apprenant";
+});
+</script>
 </body>
 </html>
