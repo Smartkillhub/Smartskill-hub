@@ -211,6 +211,70 @@ print("Bienvenue", nom)</code></pre>
 <p>Crée une fonction qui affiche "Bienvenue sur SMARTSKILL HUB".</p>
 </div>
 
+<div class="lesson">
+<h2>📝 Test d'évaluation Python</h2>
+
+<form id="quizPython">
+
+<p>1. Quel mot permet de créer une fonction en Python ?</p>
+<label><input type="radio" name="q1" value="a"> function</label><br>
+<label><input type="radio" name="q1" value="b"> def</label><br>
+<label><input type="radio" name="q1" value="c"> create</label>
+
+<p>2. Quelle fonction affiche un résultat ?</p>
+<label><input type="radio" name="q2" value="a"> print()</label><br>
+<label><input type="radio" name="q2" value="b"> input()</label><br>
+<label><input type="radio" name="q2" value="c"> show()</label>
+
+<p>3. Quel symbole permet d'écrire un commentaire ?</p>
+<label><input type="radio" name="q3" value="a"> //</label><br>
+<label><input type="radio" name="q3" value="b"> *</label><br>
+<label><input type="radio" name="q3" value="c"> #</label>
+
+<p>4. Quel symbole représente une multiplication ?</p>
+<label><input type="radio" name="q4" value="a"> +</label><br>
+<label><input type="radio" name="q4" value="b"> *</label><br>
+<label><input type="radio" name="q4" value="c"> /</label>
+
+<p>5. Quelle fonction permet de demander une saisie ?</p>
+<label><input type="radio" name="q5" value="a"> print()</label><br>
+<label><input type="radio" name="q5" value="b"> input()</label><br>
+<label><input type="radio" name="q5" value="c"> len()</label>
+
+<br>
+<button type="button" onclick="corrigerPython()">Terminer le test</button>
+
+<p id="resultatPython"></p>
+</form>
+</div>
+
+<script>
+function corrigerPython() {
+  const reponses = {
+    q1: "b",
+    q2: "a",
+    q3: "c",
+    q4: "b",
+    q5: "b"
+  };
+
+  let score = 0;
+
+  for (let question in reponses) {
+    const choix = document.querySelector(
+      'input[name="' + question + '"]:checked'
+    );
+
+    if (choix && choix.value === reponses[question]) {
+      score += 4;
+    }
+  }
+
+  document.getElementById("resultatPython").innerHTML =
+    "Votre note : " + score + "/20";
+}
+</script>
+
 
 <div class="lesson">
 <h2>🎯 Exercice pratique</h2>
