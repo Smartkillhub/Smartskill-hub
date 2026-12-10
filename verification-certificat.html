@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vérification des certificats - SMARTSKILL HUB</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5fb;
+  margin: 0;
+  padding: 20px;
+  color: #10264b;
+}
+
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+h1 {
+  color: #10264b;
+}
+
+input {
+  width: 90%;
+  padding: 14px;
+  margin: 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  background: #10264b;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#resultat {
+  margin-top: 25px;
+  padding: 15px;
+  border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🏆 SMARTSKILL HUB</h1>
+<h2>Vérification des certificats</h2>
+
+<p>Entrez le numéro de votre certificat pour vérifier son authenticité.</p>
+
+<input
+  type="text"
+  id="numeroCertificat"
+  placeholder="Exemple : SSH-PY-123456"
+>
+
+<br>
+
+<button onclick="verifierCertificat()">
+Vérifier mon certificat
+</button>
+
+<div id="resultat"></div>
+
+</div>
+
+<script>
+function verifierCertificat() {
+
+  const numero = document
+    .getElementById("numeroCertificat")
+    .value.trim();
+
+  const resultat = document.getElementById("resultat");
+
+  if (numero === "") {
+    resultat.innerHTML = "Veuillez entrer un numéro de certificat.";
+    return;
+  }
+
+  if (numero === "SSH-PY-1796941696526") {
+
+    resultat.innerHTML = `
+      <h3 style="color:green;">✅ CERTIFICAT RECONNU</h3>
+      <p><strong>Nom :</strong> TRAORE Ben Abdou Razak</p>
+      <p><strong>Formation :</strong> Programmation Python</p>
+      <p><strong>Note :</strong> 20/20</p>
+      <p><strong>Date :</strong> 10/12/2026</p>
+      <p>SMARTSKILL HUB confirme l'existence de cet enregistrement.</p>
+    `;
+
+  } else {
+
+    resultat.innerHTML = `
+      <h3 style="color:red;">❌ CERTIFICAT NON RECONNU</h3>
+      <p>Ce numéro ne figure pas dans notre registre.</p>
+    `;
+  }
+}
+</script>
+
+</body>
+</html>
