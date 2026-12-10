@@ -193,6 +193,81 @@ footer {
       <a href="verification-certificat.html">Vérifier un certificat →</a>
     </div>
 
+    <div class="card">
+      <h3>📋 Mon historique des examens</h3>
+
+      <div id="historiqueExamens">
+        <p>Aucun examen enregistré pour le moment.</p>
+      </div>
+
+      <button onclick="ajouterExamen()">
+        Ajouter un résultat de test
+      </button>
+    </div>
+
+    <script>
+    function afficherExamens() {
+      const examens = JSON.parse(
+        localStorage.getItem("historiqueExamens") || "[]"
+      );
+
+      const zone = document.getElementById("historiqueExamens");
+
+      if (examens.length === 0) {
+        zone.innerHTML = "<p>Aucun examen enregistré.</p>";
+        return;
+      }
+
+      zone.innerHTML = examens.map(examen => `
+        <div style="border-bottom:1px solid #ddd;padding:10px 0;">
+          <strong>${examen.nom}</strong>
+          <p>Note : ${examen.note}/${examen.total}</p>
+          <small>${examen.date}</small>
+        </div>
+      `).join("");
+    }
+
+    function ajouterExamen() {
+      const nom = prompt("Nom de l'examen :");
+      if (!nom) return;
+
+      const note = Number(prompt("Note obtenue :"));
+      const total = Number(prompt("Note maximale :"));
+
+      if (
+        !Number.isFinite(note) ||
+        !Number.isFinite(total) ||
+        total <= 0 ||
+        note < 0 ||
+        note > total
+      ) {
+        alert("Veuillez saisir des notes valides.");
+        return;
+      }
+
+      const examens = JSON.parse(
+        localStorage.getItem("historiqueExamens") || "[]"
+      );
+
+      examens.push({
+        nom: nom,
+        note: note,
+        total: total,
+        date: new Date().toLocaleDateString("fr-FR")
+      });
+
+      localStorage.setItem(
+        "historiqueExamens",
+        JSON.stringify(examens)
+      );
+
+      afficherExamens();
+      alert("Résultat enregistré avec succès !");
+    }
+
+    afficherExamens();
+    </script>
+
   </div>
 
   <section class="welcome" style="margin-top:20px;">
