@@ -32,7 +32,13 @@ pre {
   padding: 12px;
   overflow-x: auto;
 }
+
 @media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+
   body * {
     visibility: hidden;
   }
@@ -48,14 +54,49 @@ pre {
     left: 0;
     top: 0;
     width: 100%;
-    margin: 0;
-    box-sizing: border-box;
   }
 
-  #certificatPython button {
-    display: none;
+  .certificat-premium {
+    width: 100%;
+    max-width: none;
+    height: 265mm;
+    box-sizing: border-box;
+    padding: 20px 25px;
+    margin: 0;
+    border: 5px double #c49a35;
+    outline: 2px solid #10264b;
+    outline-offset: -12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .certificat-premium p {
+    margin: 9px 0;
+  }
+
+  .certificat-premium h2 {
+    margin: 10px 0;
+  }
+
+  .certificat-premium h3 {
+    margin: 10px 0;
+  }
+
+  .signature-python {
+    margin-top: 25px;
+  }
+
+  .bouton-certificat,
+  #nomApprenant {
+    display: none !important;
   }
 }
+
 </style>
 </head>
 <body>
