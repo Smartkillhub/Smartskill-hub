@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Espace Apprenant - SMARTSKILL HUB</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f4f9;
+  color: #172b4d;
+}
+
+header {
+  background: #10264b;
+  color: white;
+  padding: 25px 15px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 8px;
+}
+
+.container {
+  max-width: 950px;
+  margin: 25px auto;
+  padding: 15px;
+}
+
+.welcome {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.card h3 {
+  color: #174b91;
+}
+
+.number {
+  font-size: 28px;
+  font-weight: bold;
+  color: #16834a;
+}
+
+.progress {
+  background: #e1e7ef;
+  height: 12px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress div {
+  background: #16834a;
+  width: 0%;
+  height: 100%;
+}
+
+a {
+  color: #174b91;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #667085;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>SMARTSKILL HUB</h1>
+  <p>Mon espace personnel d'apprenant</p>
+</header>
+
+<div class="container">
+
+  <section class="welcome">
+    <h2>Bienvenue sur ton tableau de bord ! 👋</h2>
+    <p>Continue à apprendre et développe tes compétences.</p>
+  </section>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>📚 Mes formations</h3>
+      <p>Découvre et poursuis tes formations.</p>
+      <a href="index.html#formations">Voir les formations →</a>
+    </div>
+
+    <div class="card">
+      <h3>📊 Ma progression</h3>
+      <p class="number" id="progression">0%</p>
+      <div class="progress">
+        <div id="barre"></div>
+      </div>
+      <p>Progression de démonstration.</p>
+    </div>
+
+    <div class="card">
+      <h3>📝 Mes examens</h3>
+      <p>Retrouve tes évaluations et tes résultats.</p>
+      <a href="cours-python.html">Accéder aux cours Python →</a>
+    </div>
+
+    <div class="card">
+      <h3>🏆 Mes certificats</h3>
+      <p>Consulte tes certificats de réussite.</p>
+      <a href="verification-certificat.html">Vérifier un certificat →</a>
+    </div>
+
+  </div>
+
+  <section class="welcome" style="margin-top:20px;">
+    <h3>🚀 Mon objectif</h3>
+    <p>Apprendre chaque jour, progresser et réussir avec SMARTSKILL HUB !</p>
+  </section>
+
+</div>
+
+<footer>
+  © 2026 SMARTSKILL HUB - Tous droits réservés.
+</footer>
+
+</body>
+</html>
