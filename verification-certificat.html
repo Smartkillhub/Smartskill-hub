@@ -124,8 +124,8 @@ function verifierCertificat() {
   }
 
   const certificat = certificats.find(
-    c => c.numero.toUpperCase() === numero
-  );
+  c => c.numero.trim().toUpperCase() === numero.trim().toUpperCase()
+);
 
   if (certificat) {
 
