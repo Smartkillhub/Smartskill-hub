@@ -273,45 +273,146 @@ print("Bienvenue", nom)</code></pre>
 
 <div id="certificatPython" style="display:none; background:#fff; border:5px double #d4af37; padding:25px; text-align:center; margin-top:25px;">
 
-<h2>🏆 CERTIFICAT DE RÉUSSITE</h2>
-<p>Nom de l'apprenant :</p>
+
+<style>
+#certificatPython {
+  font-family: Arial, sans-serif;
+}
+
+.certificat-premium {
+  background: white;
+  border: 6px double #c49a35;
+  outline: 2px solid #10264b;
+  outline-offset: -13px;
+  padding: 35px 20px;
+  margin: 20px auto;
+  text-align: center;
+  color: #10264b;
+  max-width: 750px;
+  box-sizing: border-box;
+}
+
+.certificat-premium h2 {
+  color: #10264b;
+  margin: 18px 0;
+}
+
+.certificat-premium h3 {
+  color: #b38725;
+  font-size: 27px;
+  border-bottom: 2px solid #c49a35;
+  display: inline-block;
+  padding: 8px 20px;
+}
+
+.certificat-premium p {
+  line-height: 1.7;
+}
+
+.numero-certificat {
+  font-size: 13px;
+  color: #666;
+}
+
+.signature-python {
+  margin-top: 40px;
+  border-top: 1px solid #10264b;
+  display: inline-block;
+  padding: 10px 25px;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  #certificatPython,
+  #certificatPython * {
+    visibility: visible;
+  }
+
+  #certificatPython {
+    display: block !important;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+  }
+
+  .certificat-premium {
+    border: 6px double #c49a35;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    max-width: 100%;
+  }
+
+  .bouton-certificat,
+  #nomApprenant {
+    display: none !important;
+  }
+}
+</style>
+
+<p class="bouton-certificat">Nom de l'apprenant :</p>
 
 <input
   type="text"
   id="nomApprenant"
   placeholder="Entrez votre nom complet"
+  class="bouton-certificat"
+  style="padding:12px;width:90%;max-width:350px;"
 >
-<p>Ce certificat est décerné à :</p>
 
-<h3 id="nomSurCertificat">Nom de l'apprenant</h3>
-<button onclick="window.print()">
-📥 Télécharger mon certificat en PDF
+<div class="certificat-premium">
+
+  <p style="font-size:35px;">🏆</p>
+
+  <h2>CERTIFICAT DE RÉUSSITE</h2>
+
+  <p>SMARTSKILL HUB</p>
+
+  <p>Certificat officiel de formation</p>
+
+  <p>Ce certificat est décerné à :</p>
+
+  <h3 id="nomSurCertificat">
+    Nom de l'apprenant
+  </h3>
+
+  <p>SMARTSKILL HUB certifie que</p>
+
+  <p>a terminé avec succès la formation :</p>
+
+  <h2>🐍 PROGRAMMATION PYTHON</h2>
+
+  <p>
+    Note obtenue :
+    <strong id="noteCertificatPython"></strong>/20
+  </p>
+
+  <p>
+    Date d'obtention :
+    <strong id="dateCertificatPython"></strong>
+  </p>
+
+  <p class="numero-certificat">
+    Numéro du certificat :
+    <strong id="numeroCertificatPython"></strong>
+  </p>
+
+  <p>Félicitations pour votre réussite !</p>
+
+  <div class="signature-python">
+    <strong>SMARTSKILL HUB</strong>
+    <p>Direction pédagogique</p>
+  </div>
+
+</div>
+
+<button class="bouton-certificat"
+  onclick="window.print()">
+  📥 Télécharger mon certificat en PDF
 </button>
-<p style="font-size:18px; color:#10264b;">
-<strong>SMARTSKILL HUB</strong>
-</p>
-
-<p style="font-size:16px;">
-Certificat officiel de formation
-</p>
-
-<p>
-Date d'obtention :
-<strong id="dateCertificatPython"></strong>
-</p>
-<p>SMARTSKILL HUB certifie que</p>
-
-<p>a terminé avec succès la formation</p>
-
-<h2>🐍 PROGRAMMATION PYTHON</h2>
-
-<p>Note obtenue : <strong id="noteCertificatPython"></strong>/20</p>
-
-<p>Félicitations pour votre réussite !</p>
-
-<p>SMARTSKILL HUB</p>
-
-<button onclick="window.print()">Imprimer le certificat</button>
 
 </div>
 
@@ -319,7 +420,14 @@ Date d'obtention :
 
 <script>
 
+document.getElementById("nomApprenant")
+.addEventListener("input", function() {
+  document.getElementById("nomSurCertificat")
+  .textContent = this.value.trim() || "Nom de l'apprenant";
+});
+
 function corrigerPython() {
+
   const reponses = {
     q1: "b",
     q2: "a",
@@ -346,12 +454,20 @@ function corrigerPython() {
   const certificat = document.getElementById("certificatPython");
 
   if (score >= 14) {
+
     certificat.style.display = "block";
 
-    document.getElementById("noteCertificatPython").textContent = score;
-document.getElementById("dateCertificatPython").textContent =
-  new Date().toLocaleDateString("fr-FR");
+    document.getElementById("noteCertificatPython")
+      .textContent = score;
+
+    document.getElementById("dateCertificatPython")
+      .textContent = new Date().toLocaleDateString("fr-FR");
+
+    document.getElementById("numeroCertificatPython")
+      .textContent = "SSH-PY-" + Date.now();
+
   } else {
+
     certificat.style.display = "none";
 
     alert("Vous devez obtenir au moins 14/20 pour réussir. Continuez vos efforts !");
@@ -359,6 +475,7 @@ document.getElementById("dateCertificatPython").textContent =
 }
 
 </script>
+
 
 
 <div class="lesson">
