@@ -316,6 +316,8 @@ function corrigerPython() {
     certificat.style.display = "block";
 
     document.getElementById("noteCertificatPython").textContent = score;
+document.getElementById("dateCertificatPython").textContent =
+  new Date().toLocaleDateString("fr-FR");
   } else {
     certificat.style.display = "none";
 
