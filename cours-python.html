@@ -60,7 +60,32 @@ pre {
   box-sizing: border-box;
 }
 
+#certificatPython {
+  page-break-inside: avoid !important;
+  break-inside: avoid !important;
+}
 
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 0;
+  }
+
+  html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  #certificatPython {
+    width: 210mm !important;
+    height: 297mm !important;
+    max-width: 210mm !important;
+    margin: 0 auto !important;
+    overflow: hidden !important;
+    page-break-after: avoid !important;
+    break-after: avoid !important;
+  }
+}
   
 
 
