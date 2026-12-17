@@ -111,6 +111,34 @@ pre {
   }
 }
 
+/* CORRECTION DU CADRE DU CERTIFICAT PYTHON */
+
+#certificatPython {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  position: relative;
+  padding: 35px;
+  border: 5px solid #c8a84b;
+  box-shadow:
+    inset 0 0 0 5px white,
+    inset 0 0 0 9px #10264b;
+  background: #ffffff;
+  overflow: visible;
+}
+
+@media print {
+  #certificatPython {
+    position: relative;
+    width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
+
 </style>
 </head>
 <body>
