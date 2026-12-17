@@ -547,7 +547,7 @@ print("Bienvenue", nom)</code></pre>
 </div>
 
 <button class="bouton-certificat"
-  onclick="window.print()">
+  onclick="imprimerCertificatPython()">
   📥 Télécharger mon certificat en PDF
 </button>
 
@@ -628,5 +628,112 @@ document.getElementById("nomApprenant").addEventListener("input", function() {
         this.value.trim() || "Nom de l'apprenant";
 });
 </script>
+
+<script>
+function imprimerCertificatPython() {
+
+  const certificat = document.querySelector(
+    "#certificatPython .certificat-premium"
+  );
+
+  if (!certificat) {
+    alert("Certificat introuvable !");
+    return;
+  }
+
+  const fenetre = window.open("", "_blank");
+
+  if (!fenetre) {
+    alert("Autorise les fenêtres pop-up pour imprimer le certificat.");
+    return;
+  }
+
+  fenetre.document.open();
+
+  fenetre.document.write(`
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+      <meta charset="UTF-8">
+      <title>Certificat SMARTSKILL HUB</title>
+
+      <style>
+        @page {
+          size: A4 portrait;
+          margin: 10mm;
+        }
+
+        * {
+          box-sizing: border-box;
+        }
+
+        body {
+          margin: 0;
+          padding: 0;
+          font-family: Arial, sans-serif;
+          background: white;
+        }
+
+        .certificat-premium {
+          width: 190mm;
+          height: 277mm;
+          margin: 0;
+          padding: 30px 20px;
+          text-align: center;
+          color: #10264b;
+          background: white;
+          border: 6px double #c49a35;
+          outline: 2px solid #10264b;
+          outline-offset: -13px;
+          overflow: hidden;
+          break-inside: avoid;
+          page-break-inside: avoid;
+        }
+
+        h2 {
+          color: #10264b;
+          margin: 18px 0;
+        }
+
+        h3 {
+          color: #b38725;
+          font-size: 27px;
+          border-bottom: 2px solid #c49a35;
+          display: inline-block;
+          padding: 8px 20px;
+        }
+
+        p {
+          line-height: 1.7;
+        }
+
+        .numero-certificat {
+          font-size: 13px;
+          color: #666;
+        }
+
+        @media print {
+          body {
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+          }
+        }
+      </style>
+    </head>
+
+    <body>
+      ${certificat.outerHTML}
+    </body>
+    </html>
+  `);
+
+  fenetre.document.close();
+  fenetre.focus();
+  fenetre.print();
+}
+</script>
+</body>
+</html>
+
 </body>
 </html>
