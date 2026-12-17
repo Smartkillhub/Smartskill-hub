@@ -59,30 +59,27 @@ pre {
   
 
 
+
 .certificat-premium {
-  width: 90%;
-  max-width: 90%;
-  height: 265mm;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  min-height: 250mm;
   box-sizing: border-box;
-  padding: 20px 25px;
+  padding: 20px;
   margin: 0 auto;
-
   border: 6px solid #c49a35 !important;
-  outline: none !important;
-
   box-shadow: inset 0 0 0 4px #10264b;
-
   display: flex;
   flex-direction: column;
-  justify-content: center;
-
-  overflow: hidden;
+  justify-content: space-evenly;
+  overflow: visible;
   page-break-inside: avoid;
   break-inside: avoid;
-
   -webkit-print-color-adjust: exact;
   print-color-adjust: exact;
 }
+
 
 
 
@@ -416,6 +413,7 @@ print("Bienvenue", nom)</code></pre>
   style="padding:12px;width:90%;max-width:350px;"
 >
 
+
 <div class="certificat-premium">
 
   <p style="font-size:35px;">🏆</p>
@@ -423,9 +421,7 @@ print("Bienvenue", nom)</code></pre>
   <h2>CERTIFICAT DE RÉUSSITE</h2>
 
   <p>SMARTSKILL HUB</p>
-
   <p>Certificat officiel de formation</p>
-
   <p>Ce certificat est décerné à :</p>
 
   <h3 id="nomSurCertificat">
@@ -433,39 +429,41 @@ print("Bienvenue", nom)</code></pre>
   </h3>
 
   <p>SMARTSKILL HUB certifie que</p>
-
   <p>a terminé avec succès la formation :</p>
 
-<p class="numero-certificat">
-  Numéro du certificat :
-  <strong id="numeroCertificatPython"></strong>
-</p>
+  <p class="numero-certificat">
+    Numéro du certificat :
+    <strong id="numeroCertificatPython"></strong>
+  </p>
 
-<p class="date-certificat">
-  Date de délivrance :
-  <strong id="dateCertificatPython"></strong>
-</p>
-
+  <p class="date-certificat">
+    Date de délivrance :
+    <strong id="dateCertificatPython"></strong>
+  </p>
 
   <h2>🐍 PROGRAMMATION PYTHON</h2>
 
   <p>
     Note obtenue :
     <strong id="noteCertificatPython"></strong>/20
-    </p>
-
-
-<div style="margin-top:40px; text-align:right;">
-  <p><strong>La Direction de SMARTSKILL HUB</strong></p>
-
-  <p style="font-family:cursive; font-size:26px; color:#10264b;">
-    SMARTSKILL HUB
   </p>
 
-  <hr style="width:180px; margin-left:auto;">
+  <div style="margin-top:35px; text-align:right;">
+    <p><strong>La Direction de SMARTSKILL HUB</strong></p>
 
-  <p>Signature officielle</p>
+    <p style="font-family:cursive; font-size:26px; color:#10264b;">
+      SMARTSKILL HUB
+    </p>
+
+    <hr style="width:180px; margin-left:auto;">
+
+    <p>Signature officielle</p>
+  </div>
+
+  <p>Félicitations pour votre réussite !</p>
+
 </div>
+
   <p>
     Date d'obtention :
     <strong id="dateCertificatPython"></strong>
