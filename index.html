@@ -1441,6 +1441,35 @@ function changeLanguage() {
       "Erreur : Supabase n'est pas initialisé.";
   }
 </script>
+<script>
+document.getElementById("inscriptionApprenant").addEventListener("submit", async function(event) {
+  event.preventDefault();
+
+  const nom = document.getElementById("nomApprenant").value.trim();
+  const email = document.getElementById("emailApprenant").value.trim();
+  const motDePasse = document.getElementById("motDePasseApprenant").value;
+  const message = document.getElementById("messageInscription");
+
+  message.textContent = "Création de votre compte en cours...";
+
+  const { data, error } = await supabaseClient.auth.signUp({
+    email: email,
+    password: motDePasse,
+    options: {
+      data: {
+        full_name: nom
+      }
+    }
+  });
+
+  if (error) {
+    message.textContent = "Erreur : " + error.message;
+    return;
+  }
+
+  message.textContent = "Compte créé ! Consultez votre e-mail pour confirmer votre inscription.";
+});
+</script>
 </body>
 </html>
 
