@@ -1265,7 +1265,57 @@ function changeLanguage() {
 }
 </script>
 
+<!-- ESPACE APPRENANT SMARTSKILL HUB -->
 
+<section id="espace-apprenant" style="
+  background:#f0f4f8;
+  padding:30px 15px;
+  text-align:center;
+">
+
+  <h2>Créer mon compte apprenant</h2>
+
+  <p>Inscris-toi pour accéder à ton espace de formation.</p>
+
+  <form id="inscriptionApprenant" style="
+    max-width:400px;
+    margin:20px auto;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+  ">
+
+    <input
+      type="text"
+      id="nomApprenant"
+      placeholder="Nom complet"
+      required
+    >
+
+    <input
+      type="email"
+      id="emailApprenant"
+      placeholder="Adresse e-mail"
+      required
+    >
+
+    <input
+      type="password"
+      id="motDePasseApprenant"
+      placeholder="Créer un mot de passe"
+      minlength="6"
+      required
+    >
+
+    <button type="submit">
+      Créer mon compte
+    </button>
+
+    <p id="messageInscription"></p>
+
+  </form>
+
+</section>
 <footer class="footer">
   <h2>SMARTSKILL HUB</h2>
   <p>Learn skills. Build your Future.</p>
