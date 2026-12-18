@@ -1371,7 +1371,26 @@ function changeLanguage() {
 
   console.log("SMARTSKILL HUB connecté à Supabase !");
 </script>
+<div id="testSupabase" style="
+  background:#e8f5e9;
+  color:#1b5e20;
+  padding:15px;
+  margin:20px;
+  text-align:center;
+  border-radius:10px;
+">
+  Vérification de SMARTSKILL HUB...
+</div>
 
+<script>
+  if (window.supabase && typeof supabaseClient !== "undefined") {
+    document.getElementById("testSupabase").textContent =
+      "SMARTSKILL HUB : Supabase est initialisé avec succès !";
+  } else {
+    document.getElementById("testSupabase").textContent =
+      "Erreur : Supabase n'est pas initialisé.";
+  }
+</script>
 </body>
 </html>
 
